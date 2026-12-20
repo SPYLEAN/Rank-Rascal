@@ -152,7 +152,7 @@ export default function GamePage() {
             />
             <figcaption className="mt-3 text-sm text-cloud-white/55">Interface concept. Not in-game footage.</figcaption>
           </figure>
-          <Link href="/#investigate" className="action-primary mt-10">
+          <Link href="/rascal-realms#investigate" className="action-primary mt-10">
             Try an investigation <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </Link>
         </div>
@@ -224,7 +224,7 @@ export default function GamePage() {
               <p className="section-kicker">The squad</p>
               <h2 className="section-title">Three heroes at launch. Three more on the way.</h2>
               <p className="section-lede">No hero owns the answer; a complete theory needs perspectives to overlap. Trickster, Lorekeeper and Badge Scout arrive in later updates.</p>
-              <Link href="/#heroes" className="text-link mt-6">
+              <Link href="/rascal-realms#heroes" className="text-link mt-6">
                 Open the hero selector <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </div>
@@ -268,7 +268,7 @@ export default function GamePage() {
             <p className="section-lede">
               Every Chapter 1 area, in order. Release 1.0 opens the first three; the rest arrive in updates. All of it is in pre-production, and the concept art sets the direction, not the final look.
             </p>
-            <Link href="/#explore-stickerwood" className="text-link mt-6">
+            <Link href="/rascal-realms#explore-stickerwood" className="text-link mt-6">
               Open the interactive atlas <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>

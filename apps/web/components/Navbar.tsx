@@ -7,11 +7,12 @@ import React, { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 
 const NAV_ITEMS = [
-  { href: "/#enter-stickerwood", label: "The Game" },
-  { href: "/#world-lies", label: "Story" },
-  { href: "/#heroes", label: "Heroes" },
-  { href: "/#investigate", label: "Investigate" },
-  { href: "/#explore-stickerwood", label: "World" },
+  { href: "/", label: "Rascal Labs" },
+  { href: "/rascal-realms#enter-stickerwood", label: "The Game" },
+  { href: "/rascal-realms#world-lies", label: "Story" },
+  { href: "/rascal-realms#heroes", label: "Heroes" },
+  { href: "/rascal-realms#investigate", label: "Investigate" },
+  { href: "/rascal-realms#explore-stickerwood", label: "World" },
   { href: "/updates", label: "Updates" },
   { href: "/community", label: "Community" },
 ] as const;
@@ -29,10 +30,13 @@ export const Navbar: React.FC = () => {
     return () => document.removeEventListener("keydown", onKey);
   }, [mobileMenuOpen]);
 
+  // The studio landing page ("/") has its own simple header; this one belongs to Rascal Realms.
+  if (pathname === "/") return null;
+
   return (
     <header data-razz-clear className="sticky top-0 z-50 border-b border-cloud-white/10 bg-[#121526]/90 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-6 px-4 sm:h-20 sm:px-6 lg:px-8">
-        <Link href="/" className="group flex items-center gap-3" aria-label="Rascal Realms: Crownfall home">
+        <Link href="/rascal-realms" className="group flex items-center gap-3" aria-label="Rascal Realms: Crownfall">
           <Image src="/brand/app-icon.webp" alt="" width={44} height={44} className="h-10 w-10 rounded-lg object-contain sm:h-11 sm:w-11" priority />
           <span>
             <span className="block font-display text-lg font-bold leading-tight text-cloud-white transition group-hover:text-antique-gold">Rascal Realms</span>

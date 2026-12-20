@@ -40,3 +40,14 @@ export const SOCIAL_LINKS: readonly SocialLink[] = ORDER.flatMap((id) => {
   const { label, href } = OFFICIAL_PROFILES[id];
   return isOfficialProfileUrl(id, href) ? [{ id, label, href }] : [];
 });
+
+/**
+ * The studio's contact address: the owner's main inbox, set per deploy as NEXT_PUBLIC_SUPPORT_EMAIL
+ * (already used by /support). Never hard-coded here. Without it, contact links fall back to Discord.
+ */
+export const CONTACT_EMAIL = process.env.NEXT_PUBLIC_SUPPORT_EMAIL?.trim() || null;
+
+/** A contact link with a subject line when there is an email, otherwise the Discord invite. */
+export function contactHref(subject: string): string {
+  return CONTACT_EMAIL ? `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}` : DISCORD_URL;
+}

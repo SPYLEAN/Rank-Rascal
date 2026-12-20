@@ -51,7 +51,7 @@ const HANDWRITTEN: CanonEntry[] = [
     phrasings: ["what is this game", "what kind of game is it", "tell me about the game", "what is crownfall", "what is rascal realms", "whats the game about", "explain the game", "what genre is it"],
     keywords: [["crownfall", 2], ["rascal realms", 2], ["game", 1], ["genre", 2], ["about", 0.5]],
     related: ["story", "loop", "status"],
-    link: { label: "Discover the game", href: "/#enter-stickerwood" },
+    link: { label: "Discover the game", href: "/rascal-realms#enter-stickerwood" },
     status: "confirmed",
   },
   {
@@ -134,7 +134,7 @@ const HANDWRITTEN: CanonEntry[] = [
     phrasings: ["how do you play", "what is the gameplay", "what do you do in the game", "what is the gameplay loop", "how does the game work", "is there combat"],
     keywords: [["gameplay", 4], ["loop", 3], ["play", 1], ["combat", 2], ["fight", 2], ["explore", 2], ["mechanic", 2], ["work", 1]],
     related: ["lies", "coop", "progression"],
-    link: { label: "The four-move loop", href: "/#enter-stickerwood" },
+    link: { label: "The four-move loop", href: "/rascal-realms#enter-stickerwood" },
     status: "confirmed",
   },
   {
@@ -158,7 +158,7 @@ const HANDWRITTEN: CanonEntry[] = [
     phrasings: ["why does the world lie", "what is the world lies", "what is a fraud", "how do frauds work", "how do investigations work", "what are frauds", "how do i find the lie"],
     keywords: [["lie", 3], ["fraud", 4], ["world lies", 4], ["investigation", 3], ["evidence", 2], ["clue", 2], ["mystery", 2], ["expose", 2], ["accuse", 2]],
     related: ["fairness", "first-fraud", "loop"],
-    link: curated("lies").link ?? { label: "Try an investigation", href: "/#investigate" },
+    link: curated("lies").link ?? { label: "Try an investigation", href: "/rascal-realms#investigate" },
     status: "confirmed",
   },
   {
@@ -182,7 +182,7 @@ const HANDWRITTEN: CanonEntry[] = [
     phrasings: ["what is the first fraud", "what is the sign that lied", "what happens at the crossroads", "what is the first mystery", "how does the first quest work"],
     keywords: [["first fraud", 5], ["sign", 3], ["crossroads", 4], ["first mystery", 4], ["first quest", 3], ["footprint", 3], ["sign that lied", 3]],
     related: ["lies", "fairness", "area-rascal-plaza"],
-    link: { label: "Play the first mystery", href: "/#investigate" },
+    link: { label: "Play the first mystery", href: "/rascal-realms#investigate" },
     status: "planned",
   },
   // ── Heroes (overview; each hero is generated below) ─────────────────────────
@@ -194,7 +194,7 @@ const HANDWRITTEN: CanonEntry[] = [
     phrasings: ["which hero should i pick", "who are the heroes", "what classes are there", "how many heroes are there", "who can i play as", "which characters are playable", "best hero"],
     keywords: [["hero", 3], ["class", 3], ["playable", 3], ["pick", 2], ["choose", 2], ["best", 1], ["launch hero", 3]],
     related: ["hero-crown-knight", "hero-glitchcaster", "hero-shadow-ranger"],
-    link: curated("heroes").link ?? { label: "Meet the heroes", href: "/#heroes" },
+    link: curated("heroes").link ?? { label: "Meet the heroes", href: "/rascal-realms#heroes" },
     status: "planned",
   },
   {
@@ -218,7 +218,7 @@ const HANDWRITTEN: CanonEntry[] = [
     phrasings: ["what is stickerwood", "what is the world like", "how big is the map", "how many areas are there", "where does the game take place", "what places can i explore", "list the areas"],
     keywords: [["stickerwood", 4], ["area", 3], ["map", 3], ["world", 2], ["realm", 2], ["explore", 1], ["open world", 3], ["place", 2], ["how big", 3]],
     related: ["area-starting-village", "area-king-wrongway-citadel", "future-realms"],
-    link: curated("stickerwood").link ?? { label: "Open the atlas", href: "/#explore-stickerwood" },
+    link: curated("stickerwood").link ?? { label: "Open the atlas", href: "/rascal-realms#explore-stickerwood" },
     status: "planned",
   },
   {
@@ -230,7 +230,7 @@ const HANDWRITTEN: CanonEntry[] = [
     phrasings: ["are there other realms", "what is after stickerwood", "is there a chapter 2", "will there be more worlds", "what lies beyond"],
     keywords: [["other realm", 5], ["chapter 2", 5], ["beyond", 3], ["more world", 3], ["next realm", 4], ["after stickerwood", 4]],
     related: ["roadmap", "stickerwood"],
-    link: { label: "What lies beyond", href: "/#beyond" },
+    link: { label: "What lies beyond", href: "/rascal-realms#beyond" },
     status: "planned",
   },
   // ── Characters and enemies ──────────────────────────────────────────────────
@@ -254,7 +254,7 @@ const HANDWRITTEN: CanonEntry[] = [
     phrasings: ["who is king wrongway", "who is the villain", "who is the final boss", "how do you beat wrongway", "what does wrongway do", "tell me about the boss"],
     keywords: [["wrongway", 5], ["king", 3], ["villain", 3], ["boss", 3], ["final boss", 4], ["antagonist", 3]],
     related: ["receipt", "enemies", "area-king-wrongway-citadel"],
-    link: curated("wrongway").link ?? { label: "Face him", href: "/#king-wrongway" },
+    link: curated("wrongway").link ?? { label: "Face him", href: "/rascal-realms#king-wrongway" },
     status: "concept",
   },
   {
@@ -291,7 +291,7 @@ const HANDWRITTEN: CanonEntry[] = [
     phrasings: ["how do i level up", "how does progression work", "is there leveling", "are there skill trees", "how do heroes get stronger", "what are relics"],
     keywords: [["progression", 4], ["level", 3], ["skill tree", 4], ["upgrade", 3], ["stronger", 3], ["relic", 3], ["gear", 3], ["weapon upgrade", 3], ["xp", 3]],
     related: ["currencies", "loot", "pets"],
-    link: { label: "Growing stronger", href: "/#quests" },
+    link: { label: "Growing stronger", href: "/rascal-realms#quests" },
     status: "concept",
   },
   {
@@ -303,7 +303,7 @@ const HANDWRITTEN: CanonEntry[] = [
     phrasings: ["what currencies are there", "what is gold used for", "what are crown shards", "how do i earn money in game"],
     keywords: [["currency", 5], ["gold", 4], ["crown shard", 5], ["shard", 4], ["gem", 4], ["crystal", 3], ["in game money", 3], ["earn", 1]],
     related: ["progression", "monetisation"],
-    link: { label: "Growing stronger", href: "/#quests" },
+    link: { label: "Growing stronger", href: "/rascal-realms#quests" },
     status: "planned",
   },
   {
@@ -351,7 +351,7 @@ const HANDWRITTEN: CanonEntry[] = [
     phrasings: ["what quests are there", "how many quests", "are there side quests", "what are mystery cases"],
     keywords: [["quest", 5], ["mission", 3], ["side quest", 5], ["mystery case", 5], ["hidden quest", 5]],
     related: ["loop", "first-fraud"],
-    link: { label: "The quest journal", href: "/#quests" },
+    link: { label: "The quest journal", href: "/rascal-realms#quests" },
     status: "planned",
   },
   {
@@ -507,7 +507,7 @@ const HANDWRITTEN: CanonEntry[] = [
     phrasings: ["how do i help", "how do i join", "is there a discord", "where is the community", "how can i get involved", "discord link"],
     keywords: [["help", 2], ["join", 3], ["discord", 5], ["community", 4], ["involved", 3], ["server", 2], ["rascal labs", 3]],
     related: ["review", "guild", "playtest"],
-    link: curated("help").link ?? { label: "Join Rascal Labs", href: "/#join-rascal-labs" },
+    link: curated("help").link ?? { label: "Join Rascal Labs", href: "/rascal-realms#join-rascal-labs" },
     status: "confirmed",
   },
   {
@@ -543,7 +543,7 @@ const HANDWRITTEN: CanonEntry[] = [
     phrasings: ["who made this", "who is making the game", "who is the developer", "who is spylean", "who owns rascal realms"],
     keywords: [["who made", 5], ["who is making", 5], ["creator", 4], ["developer", 2], ["studio", 4], ["spylean", 6], ["owner", 3]],
     related: ["community", "guild"],
-    link: { label: "Join Rascal Labs", href: "/#join-rascal-labs" },
+    link: { label: "Join Rascal Labs", href: "/rascal-realms#join-rascal-labs" },
     status: "confirmed",
   },
   {
@@ -622,7 +622,7 @@ const HERO_ENTRIES: CanonEntry[] = PLAYER_ROLES.map((hero) => {
     phrasings: [`who is ${name}`, `tell me about ${name}`, `what does ${name} do`, `what weapon does ${name} use`, `is ${name} playable`, `what are ${name} powers`],
     keywords: [[name, 6], ...hero.name.toLowerCase().split(" ").map((part) => [part, 2] as const), ["weapon", 1], ["power", 1], ["ability", 1]],
     related: launch ? ["heroes", "progression"] : ["future-heroes", "heroes"],
-    link: { label: "Hero selector", href: "/#heroes" },
+    link: { label: "Hero selector", href: "/rascal-realms#heroes" },
     status: launch ? "planned" : "concept",
   };
 });
@@ -640,7 +640,7 @@ const AREA_ENTRIES: CanonEntry[] = WORLD_LOCATIONS.map((area, index) => {
     phrasings: [`what is ${name}`, `tell me about ${name}`, `where is ${name}`, `what happens in ${name}`, `what is in ${name}`],
     keywords: [[name, 6], ...name.split(" ").filter((part) => part.length > 3).map((part) => [part, 2] as const)],
     related: [next ? `area-${slug(next.name)}` : "wrongway", "stickerwood"],
-    link: { label: "Open the atlas", href: "/#explore-stickerwood" },
+    link: { label: "Open the atlas", href: "/rascal-realms#explore-stickerwood" },
     status: area.release === "release-1" ? "planned" : "concept",
   };
 });
