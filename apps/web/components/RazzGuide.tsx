@@ -102,6 +102,7 @@ export function RazzGuide() {
   // intro has finished. It never takes focus, and never shows while the drawer is open or the
   // launcher has stepped aside for a form.
   useEffect(() => {
+    if (pathname === "/") return; // not on the studio home; greet on the first Rascal Realms page
     if (readStore("local", QUIET_KEY) === "1" || readStore("session", GREETED_KEY) === "1") return;
     let delay = 0;
     const start = () => {
@@ -118,7 +119,7 @@ export function RazzGuide() {
       window.removeEventListener(INTRO_DONE_EVENT, start);
       window.clearTimeout(delay);
     };
-  }, []);
+  }, [pathname]);
 
   const holdGreeting = useCallback(() => window.clearTimeout(greetingTimer.current), []);
   const releaseGreeting = useCallback((ms: number) => {
@@ -356,6 +357,10 @@ export function RazzGuide() {
   const result = shown?.result;
   const hideLauncher = docked && !open;
   const waving = greeting && greetingClear && !open;
+
+  // Razz belongs to Rascal Realms, not the Rascal Labs studio home. (After all hooks, so the
+  // greeting simply waits until the visitor opens a Rascal Realms page.)
+  if (pathname === "/") return null;
 
   return (
     <div ref={rootRef} className="pointer-events-none fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-4 z-[60] flex flex-col items-end gap-3 sm:right-6">
