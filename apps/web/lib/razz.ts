@@ -29,28 +29,28 @@ export const RAZZ_QUESTIONS: readonly RazzAnswer[] = [
     question: "What is Stickerwood?",
     answer:
       "Chapter 1's realm: ten connected areas, from Starting Village and Rascal Plaza all the way to King Wrongway's Citadel. Everything looks friendly. Most of it is lying.",
-    link: { label: "Open the atlas", href: "/#explore-stickerwood" },
+    link: { label: "Open the atlas", href: "/rascal-realms#explore-stickerwood" },
   },
   {
     id: "lies",
     question: "Why does the world lie?",
     answer:
       "The Crown turned rules into reality. When King Wrongway's commands stopped agreeing with each other, the world started editing itself to cover the gaps. Every lie leaves evidence, though. That's our advantage.",
-    link: { label: "Try an investigation", href: "/#investigate" },
+    link: { label: "Try an investigation", href: "/rascal-realms#investigate" },
   },
   {
     id: "heroes",
     question: "Which hero should I pick?",
     answer:
       "Release 1.0 launches with three. Crown Knight if you like standing in front and blocking things. Glitchcaster if you like ranged magic and big Crown-energy explosions. Shadow Ranger if you like precision, speed and noticing footprints. Trickster, Lorekeeper and Badge Scout come in later updates. I'd pick me, but I'm not playable.",
-    link: { label: "Meet the heroes", href: "/#heroes" },
+    link: { label: "Meet the heroes", href: "/rascal-realms#heroes" },
   },
   {
     id: "wrongway",
     question: "Who is King Wrongway?",
     answer:
       "Chapter 1's boss, waiting in his Citadel at the end of Stickerwood. His whole thing is misdirection: fake bridges, lying signs, false clones. He isn't a cartoon villain, which is what makes him dangerous. You'll always have enough evidence to find the truth. The game doesn't cheat, even when he does.",
-    link: { label: "Face him", href: "/#king-wrongway" },
+    link: { label: "Face him", href: "/rascal-realms#king-wrongway" },
   },
   {
     id: "status",
@@ -64,7 +64,7 @@ export const RAZZ_QUESTIONS: readonly RazzAnswer[] = [
     question: "How do I help build it?",
     answer:
       "Join Rascal Labs. Chat on the Discord, send an honest review to join the Founding QA candidate pool, or apply to the Founders Guild if you build things. Nobody pays to belong.",
-    link: { label: "Join Rascal Labs", href: "/#join-rascal-labs" },
+    link: { label: "Join Rascal Labs", href: "/rascal-realms#join-rascal-labs" },
   },
 ] as const;
 

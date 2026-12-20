@@ -850,3 +850,8 @@ a:focus-visible > .spylean-heart { animation: heart-beat 700ms ease; }
     transform: none !important;
   }
 }
+
+/* The Rascal Labs studio home has no Crownfall intro; hiding it lets the intro report itself done at once. */
+body:has(.studio-home) .intro {
+  display: none;
+}
